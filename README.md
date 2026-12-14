@@ -3,7 +3,7 @@
 Paste a URL, get a short AI summary of the page.
 Built with **Next.js** (frontend + backend), **cheerio** (scraping) and the free **Groq** API (summaries).
 
-**Live demo:** _add your Vercel URL here_
+**Live demo:** <https://pagebrief-black.vercel.app>
 
 > **Bring your own key.** The live site has no built-in AI key. Paste your own free Groq key
 > (starts with `gsk_`) into the key field. Get one in a minute at <https://console.groq.com/keys>.
