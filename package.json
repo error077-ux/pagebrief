@@ -1,0 +1,17 @@
+{
+  "name": "pagebrief",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Paste a URL, get an AI summary of the page (Next.js + Groq).",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
